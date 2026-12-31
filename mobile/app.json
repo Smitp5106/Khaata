@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "Khaata",
+    "slug": "khaata-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "khaata",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Khaata uses your microphone to record voice transactions in Gujarati, Hindi, and English."
+      }
+    },
+    "android": {
+      "package": "com.khaata.mobile",
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Allow Khaata to access your microphone to record voice transactions."
+        }
+      ],
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
